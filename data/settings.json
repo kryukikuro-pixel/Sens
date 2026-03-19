@@ -1,0 +1,33 @@
+{
+  "brand": "레전드야생",
+  "navHome": "홈",
+  "navInfo": "서버정보",
+  "navApply": "가입신청",
+  "badge": "KOREAN MINECRAFT SERVER",
+  "heroTitle": "레전드야생 서버",
+  "homeDescription": "깔끔한 시스템과 안정적인 운영을 목표로 하는 한국 마인크래프트 서버입니다.",
+  "copyButtonText": "서버 주소 복사",
+  "applyButtonText": "가입 신청하기",
+  "serverAddressLabel": "서버 주소",
+  "serverStatusLabel": "서버 상태",
+  "serverAddress": "ls.lucystudio.kr:50270",
+  "infoTitle": "서버 특징",
+  "guideTitle": "접속 안내",
+  "features": [
+    "깔끔한 디자인",
+    "안정적인 운영",
+    "한국 유저 중심",
+    "가입 신청 시스템 지원"
+  ],
+  "guides": [
+    "버전: 1.21.x",
+    "서버 주소 복사 후 멀티플레이에서 추가",
+    "닉네임 신청 후 관리자가 확인"
+  ],
+  "joinMiniTitle": "JOIN REQUEST",
+  "joinTitle": "가입 신청",
+  "applyDescription": "아래에 마인크래프트 닉네임을 입력하면 관리자가 확인할 수 있습니다.",
+  "playerNameLabel": "마인크래프트 닉네임",
+  "playerNamePlaceholder": "예: KR_Yuki",
+  "submitButtonText": "신청 보내기"
+}
